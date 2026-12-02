@@ -10,7 +10,7 @@ CREATE TABLE pacientes (
 CREATE TABLE atendentes (
     id_atendente INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
-    setor VARCHAR(50) NOT NULL
+    dia_atendimento VARCHAR(20) NOT NULL
 );
 CREATE TABLE filas (
     id_fila INT AUTO_INCREMENT PRIMARY KEY,
